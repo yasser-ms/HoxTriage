@@ -1,0 +1,32 @@
+[
+  {
+    "incident_id": "INC-001",
+    "reported_at": "2026-05-26T08:14:00Z",
+    "reporter": "alice.dupont@acme-corp.fr",
+    "subject": "URGENT: Your Office 365 password expires today - reset now",
+    "sender": "no-reply@acme-c0rp-hr.com",
+    "body": "Dear Alice, your Office 365 password expires in 2 hours. Click the link to reset your credentials.",
+    "has_attachments": false,
+    "auth_failures": ["SPF=fail", "DMARC=fail"]
+  },
+  {
+    "incident_id": "INC-002",
+    "reported_at": "2026-05-26T09:02:00Z",
+    "reporter": "marc.lefevre@acme-corp.fr",
+    "subject": "Quick favor - need urgent wire transfer",
+    "sender": "ceo.acme@gmail.com",
+    "body": "Marc, I need you to process an urgent wire transfer of EUR 47,500. Keep this confidential, do not call me. -- The CEO",
+    "has_attachments": false,
+    "auth_failures": []
+  },
+  {
+    "incident_id": "INC-003",
+    "reported_at": "2026-05-26T13:20:00Z",
+    "reporter": "anne.rousseau@acme-corp.fr",
+    "subject": "[Internal] Updated remote work policy - effective June 1st",
+    "sender": "hr@acme-corp.fr",
+    "body": "Dear team, please find attached the updated remote work policy. Reach out to HR for questions.",
+    "has_attachments": true,
+    "auth_failures": []
+  }
+]
